@@ -1,0 +1,96 @@
+{
+  "extra_models": [
+    "mistralai/Mistral-7B-Instruct-v0.3",
+    "google/gemma-2-9b-it"
+  ],
+  "real_check": [
+    {
+      "ranker": "random",
+      "n": 3000,
+      "hit_at_5": 0.257,
+      "hit_at_5_ci": 0.0156,
+      "hit_at_1": 0.0457,
+      "hit_at_1_ci": 0.0075
+    },
+    {
+      "ranker": "popularity",
+      "n": 3000,
+      "hit_at_5": 0.597,
+      "hit_at_5_ci": 0.0176,
+      "hit_at_1": 0.2127,
+      "hit_at_1_ci": 0.0146
+    },
+    {
+      "ranker": "mf",
+      "n": 3000,
+      "hit_at_5": 0.2503,
+      "hit_at_5_ci": 0.0155,
+      "hit_at_1": 0.0393,
+      "hit_at_1_ci": 0.007
+    },
+    {
+      "ranker": "llm",
+      "n": 3000,
+      "hit_at_5": 0.4077,
+      "hit_at_5_ci": 0.0176,
+      "hit_at_1": 0.0597,
+      "hit_at_1_ci": 0.0085
+    },
+    {
+      "ranker": "llm_div",
+      "n": 3000,
+      "hit_at_5": 0.2997,
+      "hit_at_5_ci": 0.0164,
+      "hit_at_1": 0.0567,
+      "hit_at_1_ci": 0.0083
+    },
+    {
+      "ranker": "llm@mistral",
+      "n": 3000,
+      "hit_at_5": 0.6413,
+      "hit_at_5_ci": 0.0172,
+      "hit_at_1": 0.2997,
+      "hit_at_1_ci": 0.0164
+    },
+    {
+      "ranker": "llm_div@mistral",
+      "n": 3000,
+      "hit_at_5": 0.524,
+      "hit_at_5_ci": 0.0179,
+      "hit_at_1": 0.261,
+      "hit_at_1_ci": 0.0157
+    },
+    {
+      "ranker": "llm@gemma",
+      "n": 3000,
+      "hit_at_5": 0.653,
+      "hit_at_5_ci": 0.017,
+      "hit_at_1": 0.2917,
+      "hit_at_1_ci": 0.0163
+    },
+    {
+      "ranker": "llm_div@gemma",
+      "n": 3000,
+      "hit_at_5": 0.5267,
+      "hit_at_5_ci": 0.0179,
+      "hit_at_1": 0.2107,
+      "hit_at_1_ci": 0.0146
+    },
+    {
+      "ranker": "llm_boot",
+      "n": 3000,
+      "hit_at_5": 0.428,
+      "hit_at_5_ci": 0.0177,
+      "hit_at_1": 0.1547,
+      "hit_at_1_ci": 0.0129
+    }
+  ],
+  "real_target_pop_pct": 0.6997641666666666,
+  "extra_parse_ok": {
+    "llm@gemma": 0.9990333333333334,
+    "llm@mistral": 0.9980666666666667,
+    "llm_boot": 0.999,
+    "llm_div@gemma": 0.9998666666666666,
+    "llm_div@mistral": 0.9998666666666668
+  }
+}

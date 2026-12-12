@@ -1,0 +1,7 @@
+openai
+pandas
+numpy
+scipy
+matplotlib
+jupyter
+nbconvert
