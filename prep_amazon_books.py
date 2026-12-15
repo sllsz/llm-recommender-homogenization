@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 1 of the SI 671 project: shrink Amazon Reviews 2023 Books (5-core, rating-only)
+Step 1 of the project: shrink Amazon Reviews 2023 Books (5-core, rating-only)
 into a small, simulation-ready subset.
 
 Input files (from https://amazon-reviews-2023.github.io, McAuley Lab, UCSD):
